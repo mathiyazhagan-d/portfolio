@@ -61,7 +61,7 @@ function Hero() {
         data-aos-offset="1px"
       >
         <a
-          href="https://drive.google.com/file/d/1f3qhV2uJVnynJdJgLfTZAFy6wjoyz0e7/view?usp=sharing"
+          href="https://drive.google.com/file/d/1V_Ai_YCEbYnsoGdo0-sWrrUO0yc_gUse/view?usp=sharing"
           target="_blank"
           rel="noreferrer"
         >
